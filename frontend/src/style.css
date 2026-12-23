@@ -1,0 +1,8 @@
+:root { color-scheme: light dark; font-family: "Segoe UI", system-ui, sans-serif; }
+main { max-width: 46rem; margin: 2rem auto; padding: 0 1rem; }
+h2 { margin-top: 2.5rem; border-bottom: 3px solid #1f6f78; }
+form { display: flex; flex-wrap: wrap; gap: .5rem; }
+input, button { font: inherit; padding: .35rem .7rem; }
+table { display: block; overflow-x: auto; border-collapse: collapse; margin-top: 1rem; }
+th, td { text-align: left; padding: .4rem .8rem; border-bottom: 1px solid #8886; }
+[role=alert] { color: #c0392b; }
